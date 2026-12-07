@@ -1,0 +1,16 @@
+{
+  "name": "imgpeek",
+  "owner": {
+    "name": "Dan Jeong"
+  },
+  "metadata": {
+    "description": "imgpeek: pictures inline in the Claude Code chat"
+  },
+  "plugins": [
+    {
+      "name": "imgpeek",
+      "source": "./mod",
+      "description": "Show images, screenshots and video frames inline in the Claude Code chat"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "imgpeek",
+  "version": "0.1.0",
+  "description": "Show images, screenshots and video frames inline in the Claude Code chat (kitty graphics protocol)",
+  "author": {
+    "name": "Dan Jeong"
+  },
+  "homepage": "https://github.com/danielyj147/imgpeek",
+  "repository": "https://github.com/danielyj147/imgpeek",
+  "license": "MIT OR Apache-2.0",
+  "keywords": [
+    "images",
+    "terminal",
+    "kitty",
+    "ghostty",
+    "screenshots"
+  ],
+  "types": "./types/index.d.ts"
+}
